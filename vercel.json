@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://club-ledger-backend.onrender.com/api/$1"
+    },
+    {
+      "source": "/login",
+      "destination": "https://club-ledger-backend.onrender.com/login"
+    },
+    {
+      "source": "/logout",
+      "destination": "https://club-ledger-backend.onrender.com/logout"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
